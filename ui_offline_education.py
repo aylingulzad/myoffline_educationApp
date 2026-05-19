@@ -1,0 +1,235 @@
+# -*- coding: utf-8 -*-
+
+################################################################################
+## Form generated from reading UI file 'offline_education.ui'
+##
+## Created by: Qt User Interface Compiler version 6.11.1
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
+
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
+    QFont, QFontDatabase, QGradient, QIcon,
+    QImage, QKeySequence, QLinearGradient, QPainter,
+    QPalette, QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QApplication, QFrame, QLabel, QLineEdit,
+    QMainWindow, QMenuBar, QPushButton, QSizePolicy,
+    QStackedWidget, QStatusBar, QWidget)
+
+class Ui_MainWindow(object):
+    def setupUi(self, MainWindow):
+        if not MainWindow.objectName():
+            MainWindow.setObjectName(u"MainWindow")
+        MainWindow.resize(800, 600)
+        MainWindow.setStyleSheet(u"")
+        self.centralwidget = QWidget(MainWindow)
+        self.centralwidget.setObjectName(u"centralwidget")
+        self.stackedWidget = QStackedWidget(self.centralwidget)
+        self.stackedWidget.setObjectName(u"stackedWidget")
+        self.stackedWidget.setGeometry(QRect(110, 30, 363, 451))
+        self.stackedWidget.setAutoFillBackground(False)
+        self.stackedWidget.setStyleSheet(u"background-color: #0F1115;")
+        self.welcome = QWidget()
+        self.welcome.setObjectName(u"welcome")
+        self.welcome.setStyleSheet(u"background-color: #0F1115;\n"
+"")
+        self.nextButton = QPushButton(self.welcome)
+        self.nextButton.setObjectName(u"nextButton")
+        self.nextButton.setGeometry(QRect(10, 350, 341, 31))
+        self.nextButton.setStyleSheet(u"background-color: #2A2D34;\n"
+"color: #E6E6E6;\n"
+"border-radius: 6px;\n"
+"padding: 6px;")
+        self.label_4 = QLabel(self.welcome)
+        self.label_4.setObjectName(u"label_4")
+        self.label_4.setGeometry(QRect(0, 250, 361, 20))
+        self.label_5 = QLabel(self.welcome)
+        self.label_5.setObjectName(u"label_5")
+        self.label_5.setGeometry(QRect(150, 150, 61, 20))
+        self.label_5.setFrameShape(QFrame.Shape.NoFrame)
+        self.label_5.setTextFormat(Qt.TextFormat.PlainText)
+        self.label_3 = QLabel(self.welcome)
+        self.label_3.setObjectName(u"label_3")
+        self.label_3.setGeometry(QRect(70, 130, 231, 20))
+        self.stackedWidget.addWidget(self.welcome)
+        self.studyplan = QWidget()
+        self.studyplan.setObjectName(u"studyplan")
+        self.studyplan.setStyleSheet(u"background-color: #0F1115;")
+        self.label_6 = QLabel(self.studyplan)
+        self.label_6.setObjectName(u"label_6")
+        self.label_6.setGeometry(QRect(130, 50, 91, 16))
+        self.label_7 = QLabel(self.studyplan)
+        self.label_7.setObjectName(u"label_7")
+        self.label_7.setGeometry(QRect(40, 80, 81, 16))
+        self.label_8 = QLabel(self.studyplan)
+        self.label_8.setObjectName(u"label_8")
+        self.label_8.setGeometry(QRect(40, 120, 71, 16))
+        self.label_9 = QLabel(self.studyplan)
+        self.label_9.setObjectName(u"label_9")
+        self.label_9.setGeometry(QRect(40, 160, 49, 16))
+        self.label_10 = QLabel(self.studyplan)
+        self.label_10.setObjectName(u"label_10")
+        self.label_10.setGeometry(QRect(40, 200, 49, 16))
+        self.nextButton2 = QPushButton(self.studyplan)
+        self.nextButton2.setObjectName(u"nextButton2")
+        self.nextButton2.setGeometry(QRect(10, 350, 341, 31))
+        self.nextButton2.setStyleSheet(u"background-color: #2A2D34;\n"
+"color: #E6E6E6;\n"
+"border-radius: 6px;\n"
+"padding: 6px;")
+        self.stackedWidget.addWidget(self.studyplan)
+        self.lessons = QWidget()
+        self.lessons.setObjectName(u"lessons")
+        self.lessons.setStyleSheet(u"background-color: #0F1115;")
+        self.label = QLabel(self.lessons)
+        self.label.setObjectName(u"label")
+        self.label.setGeometry(QRect(150, 20, 71, 41))
+        self.label.setStyleSheet(u"color: #E6E6E6;")
+        self.label_2 = QLabel(self.lessons)
+        self.label_2.setObjectName(u"label_2")
+        self.label_2.setGeometry(QRect(30, 70, 49, 16))
+        self.backButton = QPushButton(self.lessons)
+        self.backButton.setObjectName(u"backButton")
+        self.backButton.setGeometry(QRect(200, 370, 141, 26))
+        self.backButton.setStyleSheet(u"background-color: #2A2D34;\n"
+"color: #E6E6E6;\n"
+"border-radius: 6px;\n"
+"padding: 6px;")
+        self.label_11 = QLabel(self.lessons)
+        self.label_11.setObjectName(u"label_11")
+        self.label_11.setGeometry(QRect(30, 130, 49, 16))
+        self.label_13 = QLabel(self.lessons)
+        self.label_13.setObjectName(u"label_13")
+        self.label_13.setGeometry(QRect(30, 250, 49, 16))
+        self.label_14 = QLabel(self.lessons)
+        self.label_14.setObjectName(u"label_14")
+        self.label_14.setGeometry(QRect(30, 310, 49, 16))
+        self.label_12 = QLabel(self.lessons)
+        self.label_12.setObjectName(u"label_12")
+        self.label_12.setGeometry(QRect(30, 190, 61, 16))
+        self.label_15 = QLabel(self.lessons)
+        self.label_15.setObjectName(u"label_15")
+        self.label_15.setGeometry(QRect(30, 90, 311, 16))
+        self.label_16 = QLabel(self.lessons)
+        self.label_16.setObjectName(u"label_16")
+        self.label_16.setGeometry(QRect(30, 160, 301, 16))
+        self.label_17 = QLabel(self.lessons)
+        self.label_17.setObjectName(u"label_17")
+        self.label_17.setGeometry(QRect(30, 210, 301, 16))
+        self.label_18 = QLabel(self.lessons)
+        self.label_18.setObjectName(u"label_18")
+        self.label_18.setGeometry(QRect(30, 270, 301, 16))
+        self.label_19 = QLabel(self.lessons)
+        self.label_19.setObjectName(u"label_19")
+        self.label_19.setGeometry(QRect(30, 330, 271, 16))
+        self.stackedWidget.addWidget(self.lessons)
+        self.quizpage = QWidget()
+        self.quizpage.setObjectName(u"quizpage")
+        self.quizpage.setStyleSheet(u"background-color: #0F1115;")
+        self.label_20 = QLabel(self.quizpage)
+        self.label_20.setObjectName(u"label_20")
+        self.label_20.setGeometry(QRect(130, 30, 91, 31))
+        font = QFont()
+        font.setPointSize(20)
+        self.label_20.setFont(font)
+        self.question1 = QLabel(self.quizpage)
+        self.question1.setObjectName(u"question1")
+        self.question1.setGeometry(QRect(20, 80, 321, 16))
+        self.question1.setWordWrap(True)
+        self.ans1 = QLineEdit(self.quizpage)
+        self.ans1.setObjectName(u"ans1")
+        self.ans1.setGeometry(QRect(20, 110, 113, 26))
+        self.question2 = QLabel(self.quizpage)
+        self.question2.setObjectName(u"question2")
+        self.question2.setGeometry(QRect(20, 160, 321, 16))
+        self.question3 = QLabel(self.quizpage)
+        self.question3.setObjectName(u"question3")
+        self.question3.setGeometry(QRect(20, 230, 321, 16))
+        self.question4 = QLabel(self.quizpage)
+        self.question4.setObjectName(u"question4")
+        self.question4.setGeometry(QRect(20, 300, 321, 16))
+        self.submitButton = QPushButton(self.quizpage)
+        self.submitButton.setObjectName(u"submitButton")
+        self.submitButton.setGeometry(QRect(30, 380, 91, 31))
+        font1 = QFont()
+        font1.setPointSize(14)
+        self.submitButton.setFont(font1)
+        self.submitButton.setStyleSheet(u"background-color: #2A2D34;\n"
+"color: #E6E6E6;\n"
+"border-radius: 6px;\n"
+"padding: 6px;")
+        self.ans2 = QLineEdit(self.quizpage)
+        self.ans2.setObjectName(u"ans2")
+        self.ans2.setGeometry(QRect(20, 190, 113, 26))
+        self.ans3 = QLineEdit(self.quizpage)
+        self.ans3.setObjectName(u"ans3")
+        self.ans3.setGeometry(QRect(20, 260, 113, 26))
+        self.ans4 = QLineEdit(self.quizpage)
+        self.ans4.setObjectName(u"ans4")
+        self.ans4.setGeometry(QRect(20, 330, 113, 26))
+        self.resultLabel = QLabel(self.quizpage)
+        self.resultLabel.setObjectName(u"resultLabel")
+        self.resultLabel.setGeometry(QRect(240, 380, 101, 31))
+        self.resultLabel.setFont(font1)
+        self.resultLabel.setStyleSheet(u"background-color: #2A2D34;\n"
+"color: #E6E6E6;\n"
+"border-radius: 6px;\n"
+"padding: 6px;")
+        self.stackedWidget.addWidget(self.quizpage)
+        MainWindow.setCentralWidget(self.centralwidget)
+        self.menubar = QMenuBar(MainWindow)
+        self.menubar.setObjectName(u"menubar")
+        self.menubar.setGeometry(QRect(0, 0, 800, 33))
+        MainWindow.setMenuBar(self.menubar)
+        self.statusbar = QStatusBar(MainWindow)
+        self.statusbar.setObjectName(u"statusbar")
+        MainWindow.setStatusBar(self.statusbar)
+
+        self.retranslateUi(MainWindow)
+
+        self.stackedWidget.setCurrentIndex(3)
+
+
+        QMetaObject.connectSlotsByName(MainWindow)
+    # setupUi
+
+    def retranslateUi(self, MainWindow):
+        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"MainWindow", None))
+        self.nextButton.setText(QCoreApplication.translate("MainWindow", u"Start learning", None))
+        self.label_4.setText(QCoreApplication.translate("MainWindow", u"           Education should be accessible to everyone, everywhere.", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"\u062d\u0642 \u0622\u0645\u0648\u0632\u0634", None))
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"                     Haq-e Amoozesh                                ", None))
+        self.label_6.setText(QCoreApplication.translate("MainWindow", u"Grade 7 subjects ", None))
+        self.label_7.setText(QCoreApplication.translate("MainWindow", u"Mathemetics", None))
+        self.label_8.setText(QCoreApplication.translate("MainWindow", u"Science", None))
+        self.label_9.setText(QCoreApplication.translate("MainWindow", u"English", None))
+        self.label_10.setText(QCoreApplication.translate("MainWindow", u"History", None))
+        self.nextButton2.setText(QCoreApplication.translate("MainWindow", u"Open study plan", None))
+        self.label.setText(QCoreApplication.translate("MainWindow", u"Weekly plan ", None))
+        self.label_2.setText(QCoreApplication.translate("MainWindow", u"Monday", None))
+        self.backButton.setText(QCoreApplication.translate("MainWindow", u"Complete task", None))
+        self.label_11.setText(QCoreApplication.translate("MainWindow", u"Tuesday", None))
+        self.label_13.setText(QCoreApplication.translate("MainWindow", u"Thursday", None))
+        self.label_14.setText(QCoreApplication.translate("MainWindow", u"Friday", None))
+        self.label_12.setText(QCoreApplication.translate("MainWindow", u"wednesday", None))
+        self.label_15.setText(QCoreApplication.translate("MainWindow", u"Fractions, Matter, Present tense, Civilizations", None))
+        self.label_16.setText(QCoreApplication.translate("MainWindow", u"Decimals, Changes, Vocabulary, Egypt", None))
+        self.label_17.setText(QCoreApplication.translate("MainWindow", u"Ratios, Body, Reading, Greece", None))
+        self.label_18.setText(QCoreApplication.translate("MainWindow", u"Angles, Forces, Writing, Rome", None))
+        self.label_19.setText(QCoreApplication.translate("MainWindow", u"Problems, Experiments, Grammar, Revision", None))
+        self.label_20.setText(QCoreApplication.translate("MainWindow", u" Quiz!!!", None))
+        self.question1.setText(QCoreApplication.translate("MainWindow", u"The sum of angles in a triangle is 180\u00b0.", None))
+        self.ans1.setText(QCoreApplication.translate("MainWindow", u"true or false ", None))
+        self.question2.setText(QCoreApplication.translate("MainWindow", u"Plants produce oxygen during photosynthesis.", None))
+        self.question3.setText(QCoreApplication.translate("MainWindow", u"An adjective describes a noun.", None))
+        self.question4.setText(QCoreApplication.translate("MainWindow", u"The Ottoman Empire was founded before WWI.", None))
+        self.submitButton.setText(QCoreApplication.translate("MainWindow", u"Submit", None))
+        self.ans2.setText(QCoreApplication.translate("MainWindow", u"true or false", None))
+        self.ans3.setText(QCoreApplication.translate("MainWindow", u"true or false ", None))
+        self.ans4.setText(QCoreApplication.translate("MainWindow", u"true or false ", None))
+        self.resultLabel.setText(QCoreApplication.translate("MainWindow", u"  Result", None))
+    # retranslateUi
+
